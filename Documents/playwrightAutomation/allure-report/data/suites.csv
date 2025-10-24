@@ -1,0 +1,4 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","1621","Test1","chromium","Wed Aug 06 14:55:50 IST 2025","passed","Wed Aug 06 14:55:52 IST 2025","","Reporters.spec.js","",""
+"","3473","Test2","chromium","Wed Aug 06 14:55:53 IST 2025","passed","Wed Aug 06 14:55:56 IST 2025","","Reporters.spec.js","",""
+"","969","Test3","chromium","Wed Aug 06 14:55:56 IST 2025","passed","Wed Aug 06 14:55:57 IST 2025","","Reporters.spec.js","",""
